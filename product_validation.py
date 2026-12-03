@@ -99,15 +99,18 @@ for product in all_products:
                                 'reason': "product id is missing"})
 
 print('=========VALID PRODUCTS=========')
-print (valid_products,len(valid_products))
+print('Valid products:', len(valid_products))
+
 print('=========INVALID PRODUCTS=========')
-print(invalid_products, len(invalid_products))
+print('Invalid products:', len(invalid_products))
 
 low_stock_products=[]
 for product in valid_products:
     if product['stock']<30:
         low_stock_products.append(product)
-        print(low_stock_products,len(low_stock_products))
+
+print('=========LOW STOCK PRODUCTS=========')
+print('Low-stock count:', len(low_stock_products))
 
 valid_id=[]
 
@@ -135,3 +138,11 @@ if (
     print('final status: DATA COMPLETE')
 else:
     print('final status:DATA NOT COMPLETE')
+
+
+
+    
+
+
+
+
